@@ -1,62 +1,57 @@
-# 🜂 NullAI Tech: Official Media & Brand Assets 🜄
+<div align="center">
+  <img src="assets/hero-banner.svg" alt="Media Assets — Sovereign Architecture Banner" width="100%" />
+</div>
 
-> **Official Design Systems, High-Resolution Medallions, Vector Logos, and Brand Identity Guidelines for NullAI Tech & ZothOS**
+<br />
 
-[![Brand Identity](https://img.shields.io/badge/Identity-NullAI%20Tech-gold?style=flat-square)](#brand-identity)
-[![Visual Style](https://img.shields.io/badge/Style-24K%20Hermetic%20Gold%20%26%20Obsidian-black?style=flat-square)](#color-system--hex-palette)
-[![License: All Rights Reserved](https://img.shields.io/badge/License-Brand%20Guidelines-blue?style=flat-square)](#usage-guidelines)
+<div align="center">
+  <a href="https://zoth.nullai.tech/tools/media-assets"><img src="https://img.shields.io/badge/Zoth_Studio_v2-Workspace-D4AF37?style=for-the-badge&logo=sparkles&logoColor=black" alt="Zoth Studio Workspace" /></a>
+  <a href="https://zothos.nullai.tech"><img src="https://img.shields.io/badge/ZothOS_v3.3-Port_:3000-38BDF8?style=for-the-badge&logo=linux&logoColor=black" alt="Port :3000" /></a>
+  <a href="https://nullai.tech"><img src="https://img.shields.io/badge/Security-100%25_Zero--Egress-10B981?style=for-the-badge&logo=shield&logoColor=black" alt="Zero Egress" /></a>
+</div>
 
----
+# ⚡ Media Assets
 
-## ✦ Overview
-
-This repository hosts the canonical visual identity, high-resolution raster assets, and vector design standards for **NullAI Tech**, **ZothOS Linux**, and the sovereign **Azoth** ecosystem. 
-
-These assets ensure visual fidelity across web applications, desktop environments, documentation, and external media representations.
-
----
-
-## ✦ Core Brand Assets
-
-| Asset File | Format | Resolution | Description |
-| :--- | :--- | :--- | :--- |
-| **`NullAI-Logo-LightMode.png`** | PNG (Alpha) | 2048 x 2048 | Official high-resolution NullAI Tech corporate seal with dual-tone obsidian & gold finish. |
-| **`1nc0gn30.png`** | PNG (Alpha) | 2048 x 2048 | Sovereign founder avatar badge with cybernetic alchemical geometry and gold edge-lighting. |
+> **Media Assets — Sovereign local-first developer workstation and autonomous engine in the NullAI Platform.**
 
 ---
 
-## ✦ Color System & Hex Palette
+## 🏛️ Architectural Overview
 
-The NullAI Tech design language is founded upon the contrast between deep obsidian voids and radiant 24K alchemical gold:
+**Media Assets** is an official sovereign tool in the **[Zoth Studio v2](https://zoth.nullai.tech)** (71-Tool Matrix) and **[ZothOS Linux 3.3](https://zothos.nullai.tech)** ecosystem, engineered by **Neal Frazier Tech ([@1nc0gn30](https://github.com/1nc0gn30))**.
 
-```text
-[ Obsidian Void ]     #08080B   ████████████  Backgrounds, dark chrome, amnesic voids
-[ Deep Charcoal ]     #0F1317   ████████████  Card surfaces, secondary panels, subtle glass
-[ Sovereign Gold ]    #FFD700   ████████████  Primary accent, active highlights, 24K medallions
-[ Alchemical Amber ]  #D4AF37   ████████████  Muted gold, secondary text, hover strokes
-[ Emerald Phosphor ]  #00FF9D   ████████████  Matrix reality prompt, terminal telemetry
-[ Cyan Stream ]       #00E5FF   ████████████  Active data flows, network indicators, info badges
-[ Crimson Stealth ]   #FF3355   ████████████  Ghostmode alerts, panic killswitches, panic states
+| Property | Specification |
+| :--- | :--- |
+| **Tool ID** | `media-assets` |
+| **Category** | `Sovereign AI & Systems` |
+| **Loopback Port** | `http://127.0.0.1:3000` |
+| **Execution Mode** | `browser` |
+| **Zoth Studio Route** | [`https://zoth.nullai.tech/tools/media-assets`](https://zoth.nullai.tech/tools/media-assets) |
+
+---
+
+## 💎 Key Capabilities
+
+- **100% Zero-Egress Client & Local Enclave Execution**
+- **Real-Time Interactive Telemetry & AST Verification**
+- **Native Zoth Studio v2 & ZothOS v3.3 Integration**
+- **Zero-Egress Sovereign Guarantee**: Executes locally in-browser or on your loopback enclave (`127.0.0.1:3000`) with zero cloud telemetry.
+- **Triple-Viewport Responsive UI**: Verified across Mobile (`375px`), Tablet (`768px`), and Desktop (`1280px+`) viewports.
+
+---
+
+## 🚀 Quick Start
+
+```bash
+# Launch via CLI or Zoth Fleet Supervisor
+cd ~/NullAITech/media-assets && npm start
+
+# Or supervise the entire 73-port fleet from Zoth Studio v2:
+python3 ~/NullAITech/zoth-studio-v2/bin/ensure_fleet.py
 ```
 
 ---
 
-## ✦ Typography Standards
-
-* **Primary Display & Headings**: Cinzel / Cormorant Garamond (Esoteric Hermetic Elegance)
-* **Code & Terminal UI**: JetBrains Mono / Fira Code (High-legibility programming monospace)
-* **Application Chrome**: Inter / Segoe UI (Clean, neutral modern system UI)
-
----
-
-## ✦ Usage Guidelines
-
-1. **Aspect Ratio & Integrity**: Do not stretch, warp, skew, or rotate brand marks away from their canonical orientation.
-2. **Clear Space**: Maintain a minimum clear space surrounding all logos equal to 25% of the mark's total width.
-3. **Background Contrast**: Place gold medallions strictly against deep dark backgrounds (`#000000`, `#08080B`, `#0F1317`) or transparent alpha fields. Avoid placing against light or desaturated photographic backgrounds without contrast backing.
-
----
-
-## ✦ Inquiries & Rights
-
-For press inquiries, brand authorization, or custom asset requests, contact **[NullAI Tech](https://nullai.tech)** or visit [`https://nullai.tech`](https://nullai.tech).
+<div align="center">
+  <sub>Engineered by <b>Neal Frazier Tech</b> (<a href="https://github.com/1nc0gn30">@1nc0gn30</a>) &bull; <a href="https://nullai.tech">NullAI Platform</a> &bull; <a href="https://zoth.nullai.tech">Zoth Studio v2</a></sub>
+</div>
