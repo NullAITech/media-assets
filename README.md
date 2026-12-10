@@ -1,62 +1,46 @@
-# 🜂 NullAI Tech: Official Media & Brand Assets 🜄
+# NullAI Tech Media Assets (`media-assets`)
 
-> **Official Design Systems, High-Resolution Medallions, Vector Logos, and Brand Identity Guidelines for NullAI Tech & ZothOS**
+Official logos, medallions, color palettes, and brand identity assets for NullAI Tech and ZothOS.
 
-[![Brand Identity](https://img.shields.io/badge/Identity-NullAI%20Tech-gold?style=flat-square)](#brand-identity)
-[![Visual Style](https://img.shields.io/badge/Style-24K%20Hermetic%20Gold%20%26%20Obsidian-black?style=flat-square)](#color-system--hex-palette)
-[![License: All Rights Reserved](https://img.shields.io/badge/License-Brand%20Guidelines-blue?style=flat-square)](#usage-guidelines)
+## What It Does
 
----
+- Provides canonical high-resolution PNG alpha brand assets for NullAI Tech, ZothOS Linux, and the Azoth ecosystem.
+- Documents the official hex color system pairing obsidian backgrounds (`#08080B`, `#0F1317`) with 24K gold (`#FFD700`, `#D4AF37`) and terminal status accents (`#00FF9D`, `#00E5FF`, `#FF3355`).
+- Centralizes reusable identity artwork for web applications, desktop environments, documentation, and social cards.
 
-## ✦ Overview
+## Tech Stack & Structure
 
-This repository hosts the canonical visual identity, high-resolution raster assets, and vector design standards for **NullAI Tech**, **ZothOS Linux**, and the sovereign **Azoth** ecosystem. 
+- **Asset Format**: 2048 x 2048 PNG with alpha transparency (static asset repository, no build step)
 
-These assets ensure visual fidelity across web applications, desktop environments, documentation, and external media representations.
+| File | Format & Resolution | Description |
+| :--- | :--- | :--- |
+| `NullAI-Logo-LightMode.png` | PNG (Alpha), 2048 x 2048 | Official NullAI Tech corporate seal in obsidian and gold |
+| `1nc0gn30.png` | PNG (Alpha), 2048 x 2048 | Founder avatar badge with alchemical geometry and gold edge-lighting |
+| `README.md` | Markdown | Brand asset catalog and hex palette specification |
 
----
+### Color Palette Reference
 
-## ✦ Core Brand Assets
+- **Obsidian Void**: `#08080B` — Backgrounds, dark chrome
+- **Deep Charcoal**: `#0F1317` — Card surfaces, secondary panels
+- **Sovereign Gold**: `#FFD700` — Primary accent, active highlights, medallions
+- **Alchemical Amber**: `#D4AF37` — Muted gold, secondary text, hover strokes
+- **Emerald Phosphor**: `#00FF9D` — Terminal telemetry and reality prompts
+- **Cyan Stream**: `#00E5FF` — Active data flows, network indicators
+- **Crimson Stealth**: `#FF3355` — Ghostmode alerts and panic states
 
-| Asset File | Format | Resolution | Description |
-| :--- | :--- | :--- | :--- |
-| **`NullAI-Logo-LightMode.png`** | PNG (Alpha) | 2048 x 2048 | Official high-resolution NullAI Tech corporate seal with dual-tone obsidian & gold finish. |
-| **`1nc0gn30.png`** | PNG (Alpha) | 2048 x 2048 | Sovereign founder avatar badge with cybernetic alchemical geometry and gold edge-lighting. |
+## Quickstart
 
----
+Clone the repository to reference or copy the PNG assets into your project:
 
-## ✦ Color System & Hex Palette
-
-The NullAI Tech design language is founded upon the contrast between deep obsidian voids and radiant 24K alchemical gold:
-
-```text
-[ Obsidian Void ]     #08080B   ████████████  Backgrounds, dark chrome, amnesic voids
-[ Deep Charcoal ]     #0F1317   ████████████  Card surfaces, secondary panels, subtle glass
-[ Sovereign Gold ]    #FFD700   ████████████  Primary accent, active highlights, 24K medallions
-[ Alchemical Amber ]  #D4AF37   ████████████  Muted gold, secondary text, hover strokes
-[ Emerald Phosphor ]  #00FF9D   ████████████  Matrix reality prompt, terminal telemetry
-[ Cyan Stream ]       #00E5FF   ████████████  Active data flows, network indicators, info badges
-[ Crimson Stealth ]   #FF3355   ████████████  Ghostmode alerts, panic killswitches, panic states
+```bash
+git clone https://github.com/NullAITech/media-assets.git
+cd media-assets
 ```
 
----
+## Live URL
 
-## ✦ Typography Standards
-
-* **Primary Display & Headings**: Cinzel / Cormorant Garamond (Esoteric Hermetic Elegance)
-* **Code & Terminal UI**: JetBrains Mono / Fira Code (High-legibility programming monospace)
-* **Application Chrome**: Inter / Segoe UI (Clean, neutral modern system UI)
+- **Website**: [https://nullai.tech](https://nullai.tech)
 
 ---
 
-## ✦ Usage Guidelines
-
-1. **Aspect Ratio & Integrity**: Do not stretch, warp, skew, or rotate brand marks away from their canonical orientation.
-2. **Clear Space**: Maintain a minimum clear space surrounding all logos equal to 25% of the mark's total width.
-3. **Background Contrast**: Place gold medallions strictly against deep dark backgrounds (`#000000`, `#08080B`, `#0F1317`) or transparent alpha fields. Avoid placing against light or desaturated photographic backgrounds without contrast backing.
-
----
-
-## ✦ Inquiries & Rights
-
-For press inquiries, brand authorization, or custom asset requests, contact **[NullAI Tech](https://nullai.tech)** or visit [`https://nullai.tech`](https://nullai.tech).
+Engineered by Neal Frazier Tech ([@1nc0gn30](https://github.com/1nc0gn30)) • [NullAI Platform](https://nullai.tech)
